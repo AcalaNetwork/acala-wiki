@@ -45,7 +45,7 @@ Tokens originated from other parachains.
 
 ## Query token's metadata on assetRegistry
 
-![query asset metadata](../../networks/acala-network/integration/asset-registry-query.png)
+![query asset metadata](<../../.gitbook/assets/asset-registry-query (1).png>)
 
 ## Tools
 
@@ -97,7 +97,7 @@ For non-native tokens, like DOT, LDOT, aUSD, query `tokens` module to get balanc
 
 #### currencies.transferNativeCurrency
 
-* [https://acala.subscan.io/extrinsic?module=Currencies\&call=transfer\_native\_currency](https://acala.subscan.io/extrinsic?module=Currencies\&call=transfer\_native\_currency)
+* [https://acala.subscan.io/extrinsic?module=Currencies\&call=transfer\_native\_currency](https://acala.subscan.io/extrinsic?module=Currencies\&call=transfer_native_currency)
 * This can be used to send native token (ACA). It has slightly cheaper transaction fees compare to currencies.transfer
 
 #### balances.transfer
@@ -178,7 +178,7 @@ Refer to Send Tokens section for direct transfer transactions. In additional, to
 
 #### utility.batchAll
 
-* [https://acala.subscan.io/extrinsic?module=Utility\&call=batch\_all](https://acala.subscan.io/extrinsic?module=Utility\&call=batch\_all)
+* [https://acala.subscan.io/extrinsic?module=Utility\&call=batch\_all](https://acala.subscan.io/extrinsic?module=Utility\&call=batch_all)
 * This is similar to utility.batch but will revert all transactions upon failed transaction.
 
 ## [Transfer Code Samples](https://github.com/AcalaNetwork/acala-js-example/blob/21a3be3538260cc8a047856bf163dad75de1db3a/src/transfer-examples/readme.md)

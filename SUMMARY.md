@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Acala & Karura Wiki](README.md)
+* [Withdrawal Guide](withdrawal-guide.md)
 
 ## Acala 2.0 <a href="#acala-exodus-upgrade" id="acala-exodus-upgrade"></a>
 

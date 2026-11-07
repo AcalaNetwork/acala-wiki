@@ -31,8 +31,8 @@ The total supply of ACA is capped at 1.6 billion tokens. Acala Network will emit
 
 Additionally, the network will regularly burn 1% of any unspent emissions each month, along with 20% of the accumulated network fees. These actions, which are subject to governance adjustments, have the potential to make ACA deflationary over time, thereby enhancing its scarcity and value proposition.
 
-* [Acala Whitepaper](https://github.com/AcalaNetwork/Acala-white-paper/blob/master/Acala\_Whitepaper.pdf)
-* [Acala Token Economy Paper](https://github.com/AcalaNetwork/Acala-white-paper/blob/master/Acala\_Token\_Economy\_Paper.pdf)
+* [Acala Whitepaper](https://github.com/AcalaNetwork/Acala-white-paper/blob/master/Acala_Whitepaper.pdf)
+* [Acala Token Economy Paper](https://github.com/AcalaNetwork/Acala-white-paper/blob/master/Acala_Token_Economy_Paper.pdf)
 * [Acala Token Page](https://acala.network/acala/token)
 
 ## Network Security
@@ -50,7 +50,7 @@ Acala blockchain is secured by the Polkadot Relay Chain, and kept alive by the c
 Polkadot has a limited number of parachains. It uses an auction mechanism to allocate parachain slots where the DOT tokens are used for bidding. A parachain can lease the slot for up to 2 years on Polkadot (1 year on Kusama). Acala has been building an on-chain Treasury of DOTs (network-controlled-value) to ensure it is self-sustainable. This is also the magic behind ACA being a fixed supply non-inflationary network token.&#x20;
 
 * [Polkadot Parachain](https://wiki.polkadot.network/docs/learn-parachains)
-* [Treasury Whitepaper](https://github.com/AcalaNetwork/Acala-white-paper/blob/master/Building\_a\_Decentralized\_Sovereign\_Wealth\_Fund.pdf)
+* [Treasury Whitepaper](https://github.com/AcalaNetwork/Acala-white-paper/blob/master/Building_a_Decentralized_Sovereign_Wealth_Fund.pdf)
 
 ### Emergency Shutdown
 
@@ -60,4 +60,4 @@ In extreme cases, Acala can implement an emergency shutdown through its governan
 
 Acala continues to push the boundaries of DeFi by providing innovative liquidity solutions and promoting a secure, integrated, and user-centric blockchain environment. LDOT and Euphrates play a central role in this strategy, enabling broader participation and fostering the development of the crypto finance landscape.
 
-\
+<br>

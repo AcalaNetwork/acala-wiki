@@ -16,4 +16,4 @@ Exchanges that support the Acala network and the ACA token would support direct 
 
 #### Other Tokens on Acala <a href="#other-tokens-on-acala" id="other-tokens-on-acala"></a>
 
-By default Exchanges do NOT automatically support direct withdraw/deposit new tokens on Acala network, e.g. LCDOT. We will update the status of support as we progress.\
+By default Exchanges do NOT automatically support direct withdraw/deposit new tokens on Acala network, e.g. LCDOT. We will update the status of support as we progress.<br>

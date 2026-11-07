@@ -35,8 +35,7 @@ Any transactions that change the balance of a particular token e.g. swap, then y
 * LKSM ED: 0.0001 LKSM
 
 ([Source code](https://github.com/AcalaNetwork/Acala/blob/0411433ee03c8a9efdc16c2b6014bd0c120f12d4/runtime/karura/src/lib.rs#L747-L751))\
-\
-
+<br>
 
 ## Account Generation&#x20;
 
@@ -54,4 +53,4 @@ You can generate Acala and Karura account in the following ways:
 
 
 
-### &#x20;
+### <br>

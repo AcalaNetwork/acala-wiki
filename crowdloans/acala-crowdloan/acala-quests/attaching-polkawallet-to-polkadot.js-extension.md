@@ -30,4 +30,4 @@ Polkawallet users can link their Polkawallet account to Polkadot.js extension to
 
 ![](<../../../.gitbook/assets/Screenshot (184).png>)
 
-\
+<br>

@@ -22,7 +22,7 @@ After your EVM wallet is connected to the Acala EVM+, you can continue to the [E
 
 To deploy to our test network you need to have the [polkadot{.js}](https://polkadot.js.org/extension/) wallet extension installed in your browser.
 
-Once you have the extension installed, you can [bind your accounts](evm-account.md#2.-bind-an-existing-ethereum-account) with an EVM address and get test network funds from the [Discord faucet](broken-reference).
+Once you have the extension installed, you can [bind your accounts](evm-account.md#2.-bind-an-existing-ethereum-account) with an EVM address and get test network funds from the [Discord faucet](/broken/pages/8ov3x2LEfWPoXsNBlQOU#faucet).
 
 {% hint style="info" %}
 **Note:** For the remainder of this page we will assume you are using a local development network. If you are deploying to the test network.
@@ -112,8 +112,7 @@ The selected account should be displayed at the top of the page now:
 
 ### 2. Update the required deployment parameters
 
-Depending on the requirements, you can modify the deployment parameters of your smart contract. It is required to fill out the constructor parameters, but modifying other values is optional.\
-
+Depending on the requirements, you can modify the deployment parameters of your smart contract. It is required to fill out the constructor parameters, but modifying other values is optional.<br>
 
 ![Filled out deployment values](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAr4HPdeSWiuUx1XzEALT%2Fuploads%2F9wxhZ96rDiIYMPvpYUKb%2Fimage.png?alt=media\&token=9afddcce-b216-42e2-bd55-24a7c0cd5cad)
 
@@ -125,8 +124,7 @@ The `validUntil` field value has to be higher than the current block number, or 
 
 ### 3. Deploy the smart contract
 
-Once the parameters of deployment are ready, you can deploy the smart contract by pressing the `Deploy` button. This should prompt your EVM wallet to confirm your deployment transaction:\
-
+Once the parameters of deployment are ready, you can deploy the smart contract by pressing the `Deploy` button. This should prompt your EVM wallet to confirm your deployment transaction:<br>
 
 ![Confirming the deployment transaction](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAr4HPdeSWiuUx1XzEALT%2Fuploads%2FKRsWktz8uflxQILeGFkm%2Fimage.png?alt=media\&token=c5401b2a-5b30-4770-a1bf-018d1dd3fe2b)
 

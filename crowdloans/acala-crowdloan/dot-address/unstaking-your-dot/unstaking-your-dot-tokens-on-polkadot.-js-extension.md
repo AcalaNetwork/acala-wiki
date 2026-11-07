@@ -30,4 +30,4 @@ You will need to unstake your DOT tokens prior to contributing to the crowdloan 
 
 8\. Sign and submit the transaction.
 
-9\. You can return to `My Accounts` and select the dropdown next to balance to see that your DOT are now transferable. You can now contribute to the Acala crowdloan.\
+9\. You can return to `My Accounts` and select the dropdown next to balance to see that your DOT are now transferable. You can now contribute to the Acala crowdloan.<br>

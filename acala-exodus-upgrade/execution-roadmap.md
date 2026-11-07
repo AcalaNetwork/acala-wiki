@@ -63,7 +63,6 @@ We are developing a conversion pallet designed to allow a percentage of the coll
 
 We are preparing to implement a redemption mechanism for aSEED by drafting proposals and establishing voting protocols for redemption criteria, such as eligibility after 12 months with the underlying aSEED value being at least $1. The delivery of the redemption pallet code will enable the redemption of aSEED using treasury assets, allowing users to exit their aSEED positions.
 
-\
+<br>
 
-
-\
+<br>

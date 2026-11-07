@@ -47,4 +47,4 @@ Euphrates liquidity dApp
 The Euphrates dApp will initially be deployed with DOT-based LST liquidity vaults, and later expand to support Ethereum and other multichain LST liquidity vaults which will open up opportunities for DOT holders to get exposure for Ethereum LSTFi and vice versa.
 
 \
-\
+<br>

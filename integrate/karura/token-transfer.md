@@ -56,7 +56,7 @@ Tokens originated from other parachains. `AssetRegistry` registered the metadata
 
 ## Query token's metadata on assetRegistry
 
-![query asset metadata](../../networks/home/integration/asset-registry-query.png)
+![query asset metadata](../../.gitbook/assets/asset-registry-query.png)
 
 * **Native Network Token**
   * KAR
@@ -120,7 +120,7 @@ For non-native tokens, like KSM, LKSM, kUSD, query `tokens` module to get balanc
 
 #### currencies.transferNativeCurrency
 
-* [https://karura.subscan.io/extrinsic?module=Currencies\&call=transfer\_native\_currency](https://karura.subscan.io/extrinsic?module=Currencies\&call=transfer\_native\_currency)
+* [https://karura.subscan.io/extrinsic?module=Currencies\&call=transfer\_native\_currency](https://karura.subscan.io/extrinsic?module=Currencies\&call=transfer_native_currency)
 * This can be used to send native token (KAR). It has slightly cheaper transaction fees compare to currencies.transfer
 
 #### balances.transfer
@@ -201,7 +201,7 @@ Refer to Send Tokens section for direct transfer transactions. In additional, to
 
 #### utility.batchAll
 
-* [https://karura.subscan.io/extrinsic?module=Utility\&call=batch\_all](https://karura.subscan.io/extrinsic?module=Utility\&call=batch\_all)
+* [https://karura.subscan.io/extrinsic?module=Utility\&call=batch\_all](https://karura.subscan.io/extrinsic?module=Utility\&call=batch_all)
 * This is similar to utility.batch but will revert all transactions upon failed transaction.
 
 ## [Transfer Code Samples](https://github.com/AcalaNetwork/acala-js-example/blob/21a3be3538260cc8a047856bf163dad75de1db3a/src/transfer-examples/readme.md)

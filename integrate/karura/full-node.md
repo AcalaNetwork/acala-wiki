@@ -16,12 +16,12 @@ Note:
 
 You need to setup your dev environment first for make commands to work.
 
-The benchmark result will look similar to this: ![](../../networks/home/integration/machine-benchmark.png)
+The benchmark result will look similar to this: ![](../../.gitbook/assets/machine-benchmark.png)
 
 ## Run from Source Code
 
 * Clone the repo: [https://github.com/AcalaNetwork/acala-node](https://github.com/AcalaNetwork/acala-node)
-* Checkout tag here: [https://github.com/AcalaNetwork/acala-node/tags](https://github.com/AcalaNetwork/acala-node/tags)
+* Checkout tag here: [https://github.com/AcalaNetwork/acala-node/tags](https://github.com/AcalaNetwork/acala-node/tags)\
   Install dependencies using instructions from [here](https://github.com/AcalaNetwork/acala-node?tab=readme-ov-file#building)
 * Build Karura: `cargo build --release`
 * Run `./target/release/acala --chain=karura`
