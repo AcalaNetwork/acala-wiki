@@ -4,11 +4,12 @@ Acala and Karura are being sunset. Use this page to find the right app and guide
 
 ## Key dates
 
-| Date         | What happens                                                                 |
-| ------------ | ---------------------------------------------------------------------------- |
-| Feb 10, 2027 | Last day to withdraw external assets. Acala and Karura stop producing blocks |
-| Jan 12, 2027 | Unbound LDOT before this date as unbonding takes 28 days                     |
-| Feb 2, 2027  | Unbounding LKSM before this date as unbonding takes 7 days)                  |
+| Date         | What happens                                                                                      |
+| ------------ | ------------------------------------------------------------------------------------------------- |
+| Feb 10, 2027 | Last day to withdraw external assets. Acala and Karura stop producing blocks                      |
+| Jan 12, 2027 | Unbound LDOT before this date as unbonding takes 28 days                                          |
+| Dec 16, 2027 | If LDOT is locked for speicifc validators, unbound before this date as unlock takes extra 28 days |
+| Feb 2, 2027  | Unbounding LKSM before this date as unbonding takes 7 days)                                       |
 
 ## Apps and wikis
 
